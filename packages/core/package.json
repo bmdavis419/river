@@ -47,5 +47,8 @@
 		"typescript": "^5",
 		"neverthrow": "^8.2.0",
 		"zod": "^4.1.12"
+	},
+	"dependencies": {
+		"effect": "^3.19.8"
 	}
 }
