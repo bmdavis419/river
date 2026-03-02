@@ -12,9 +12,10 @@ import type {
 	SvelteKitRiverClient
 } from './types.js';
 
-class SvelteKitRiverClientCaller<InputType, ChunkType>
-	implements SvelteKitClientSideCaller<InputType, ChunkType>
-{
+class SvelteKitRiverClientCaller<InputType, ChunkType> implements SvelteKitClientSideCaller<
+	InputType,
+	ChunkType
+> {
 	private lifeCycleCallbacks: SvelteKitClientSideCallerOptions<ChunkType>;
 	private currentAbortController: AbortController | null = null;
 	private caller: ClientSideCaller<any>[number];

@@ -12,7 +12,11 @@ const getClient = () => {
 	}
 
 	if (!globalForDb.redisClient) {
-		globalForDb.redisClient = new Redis(env.REDIS_URL);
+		const redisUrl = env.REDIS_URL;
+		if (!redisUrl) {
+			throw new Error('REDIS_URL is required');
+		}
+		globalForDb.redisClient = new Redis(redisUrl);
 	}
 
 	return globalForDb.redisClient;

@@ -49,21 +49,21 @@
 	},
 	"peerDependencies": {
 		"svelte": "^5.0.0",
-		"@davis7dotsh/river-core": "*",
+		"@davis7dotsh/river-core": "^0.2.0",
 		"neverthrow": "^8.2.0"
 	},
 	"devDependencies": {
-		"@sveltejs/kit": "^2.47.1",
+		"@sveltejs/kit": "^2.53.4",
 		"svelte-adapter-bun": "^1.0.1",
-		"@sveltejs/package": "^2.5.4",
-		"@sveltejs/vite-plugin-svelte": "^6.2.1",
-		"nodemon": "^3.1.10",
-		"prettier": "^3.6.2",
-		"prettier-plugin-svelte": "^3.4.0",
-		"publint": "^0.3.14",
-		"svelte": "^5.41.0",
-		"svelte-check": "^4.3.3",
+		"@sveltejs/package": "^2.5.7",
+		"@sveltejs/vite-plugin-svelte": "^6.2.4",
+		"nodemon": "^3.1.14",
+		"prettier": "^3.8.1",
+		"prettier-plugin-svelte": "^3.5.0",
+		"publint": "^0.3.18",
+		"svelte": "^5.53.6",
+		"svelte-check": "^4.4.4",
 		"typescript": "^5.9.3",
-		"vite": "^7.1.10"
+		"vite": "^7.3.1"
 	}
 }
