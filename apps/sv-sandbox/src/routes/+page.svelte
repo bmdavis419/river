@@ -30,7 +30,7 @@
 		},
 		onAbort: () => {
 			console.log('Aborted stream');
-		},
+		}
 	});
 
 	const handleAbort = () => {

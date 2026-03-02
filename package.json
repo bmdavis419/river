@@ -23,8 +23,8 @@
 		"publish:tanstack": "turbo run --filter=@davis7dotsh/river-adapter-tanstack publish"
 	},
 	"devDependencies": {
-		"prettier": "^3.6.2",
-		"turbo": "^2.6.0",
+		"prettier": "^3.8.1",
+		"turbo": "^2.8.12",
 		"typescript": "^5.9.3"
 	},
 	"engines": {
