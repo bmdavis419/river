@@ -56,6 +56,7 @@ function createRiverStream() {
 
 // --- Demo usage ---
 
+// JUST CALL IT RIVER, not streams, RIVERS
 const myDemoStream = createRiverStream()
 	.input(Schema.String)
 	.runner(({ input }) =>
